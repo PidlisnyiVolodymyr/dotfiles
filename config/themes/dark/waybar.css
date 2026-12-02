@@ -1,0 +1,9 @@
+@define-color bar_bg rgba(24, 28, 36, 0.86);
+@define-color bar_border #5b9cf6;
+@define-color fg_main #dce3ee;
+@define-color fg_muted #8c98ad;
+@define-color accent #5b9cf6;
+@define-color accent_fg #11151c;
+@define-color hover_bg rgba(91, 156, 246, 0.18);
+@define-color warn #e5c07b;
+@define-color crit #f07178;

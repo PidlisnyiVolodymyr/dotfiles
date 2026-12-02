@@ -1,0 +1,15 @@
+add_newline = false
+
+[character]
+success_symbol = "[❯](bold blue)"
+error_symbol = "[❯](bold red)"
+
+[directory]
+truncation_length = 3
+truncate_to_repo = true
+
+[git_branch]
+format = "[$symbol$branch]($style) "
+
+[python]
+format = "[(py:$virtualenv)]($style) "

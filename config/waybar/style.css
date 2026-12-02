@@ -1,0 +1,100 @@
+@import "theme.css";
+
+* {
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 10.5px;
+  font-weight: 500;
+  border: none;
+  min-height: 0;
+}
+
+window#waybar {
+  background: @bar_bg;
+  color: @fg_main;
+  border: 2px solid @bar_border;
+  border-radius: 7px;
+}
+
+#workspaces {
+  padding: 0 3px;
+}
+
+#workspaces button {
+  min-width: 16px;
+  min-height: 14px;
+  padding: 0 5px;
+  margin: 1px 1px;
+  border-radius: 4px;
+  color: @fg_muted;
+  background: transparent;
+  box-shadow: none;
+}
+
+#workspaces button:hover {
+  background: @hover_bg;
+  color: @fg_main;
+}
+
+#workspaces button.focused {
+  background: @accent;
+  color: @accent_fg;
+}
+
+#workspaces button.visible:not(.focused) {
+  background: @hover_bg;
+  color: @fg_main;
+}
+
+#workspaces button.urgent {
+  background: @crit;
+  color: #ffffff;
+}
+
+#clock {
+  padding: 0 6px;
+  font-weight: 600;
+  color: @fg_main;
+}
+
+#cpu,
+#custom-gpu,
+#memory,
+#disk,
+#language,
+#pulseaudio,
+#network,
+#battery,
+#tray {
+  background: transparent;
+  padding: 0 4px;
+  color: @fg_main;
+}
+
+#tray {
+  padding-right: 6px;
+}
+
+#language {
+  font-weight: 600;
+  color: @accent;
+}
+
+#pulseaudio.muted {
+  color: @fg_muted;
+}
+
+#battery.warning {
+  color: @warn;
+}
+
+#battery.critical {
+  color: @crit;
+}
+
+#mode {
+  padding: 0 6px;
+  margin: 1px 3px;
+  border-radius: 4px;
+  background: @accent;
+  color: @accent_fg;
+}

@@ -1,0 +1,89 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 22,
+  "margin-top": 6,
+  "margin-left": 6,
+  "margin-right": 6,
+  "margin-bottom": 0,
+  "spacing": 4,
+
+  "modules-left": ["sway/workspaces", "sway/mode"],
+  "modules-center": ["clock"],
+  "modules-right": [
+    "cpu",
+    "custom/gpu",
+    "memory",
+    "disk",
+    "sway/language",
+    "pulseaudio",
+    "network",
+    "battery",
+    "tray"
+  ],
+
+  "sway/workspaces": {
+    "disable-scroll": true,
+    "all-outputs": false,
+    "format": "{name}"
+  },
+
+  "clock": {
+    "format": "{:%d %b %H:%M}",
+    "tooltip-format": "<tt>{calendar}</tt>"
+  },
+
+  "cpu": {
+    "interval": 2,
+    "format": " {usage}%"
+  },
+
+  "custom/gpu": {
+    "interval": 3,
+    "exec": "~/.config/waybar/gpu.sh",
+    "tooltip": false
+  },
+
+  "memory": {
+    "interval": 3,
+    "format": " {percentage}%",
+    "tooltip-format": "{used:0.1f}G / {total:0.1f}G ({percentage}%)"
+  },
+
+  "disk": {
+    "interval": 30,
+    "path": "/",
+    "unit": "GB",
+    "format": "󰋊 {specific_free:0.0f}G",
+    "tooltip-format": "Free: {free} / {total} ({percentage_free}%)"
+  },
+
+  "sway/language": {
+    "format": "{short}"
+  },
+
+  "pulseaudio": {
+    "format": "󰕾 {volume}%",
+    "format-muted": "󰖁",
+    "on-click": "pavucontrol"
+  },
+
+  "network": {
+    "format-wifi": "󰖩 {signalStrength}%",
+    "format-ethernet": "󰈀",
+    "format-disconnected": "󰖪",
+    "tooltip-format": "{ifname}: {ipaddr}",
+    "on-click": "nm-connection-editor"
+  },
+
+  "battery": {
+    "states": { "warning": 25, "critical": 12 },
+    "format": "󰁹 {capacity}%",
+    "format-charging": "󰂄 {capacity}%"
+  },
+
+  "tray": {
+    "icon-size": 14,
+    "spacing": 5
+  }
+}
